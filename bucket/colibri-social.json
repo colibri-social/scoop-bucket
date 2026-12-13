@@ -1,12 +1,12 @@
 {
-  "version": "0.8.3",
+  "version": "0.9.0",
   "description": "Next-generation social chat app built on the AT Protocol",
   "homepage": "https://colibri.social",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/colibri-social/colibri.social/releases/download/v0.8.3/Colibri.Social_0.8.3_x64-setup.exe#/dl.7z",
-      "hash": "dcc79e5160c8a57df7db3d8b2b9ed4d5b13a9ecd27defdeb45d6e8a05edc527d"
+      "url": "https://github.com/colibri-social/colibri.social/releases/download/v0.9.0/Colibri.Social_0.9.0_x64-setup.exe#/dl.7z",
+      "hash": "daf7d1482c8ab7c8c709e1da6d1861c761fcfed44328bdd99b90c9ee7c8b037f"
     }
   },
   "post_install": [
